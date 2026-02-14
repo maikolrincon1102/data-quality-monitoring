@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-13T21:42:09.255944",
+    "version": "1.0.0",
+    "status": "FAILED",
+    "duration_seconds": 0.06
+  },
+  "stages": {
+    "load": {
+      "timestamp": "2026-02-13T21:42:09.259180",
+      "status": "FAILED",
+      "total_rows_read": 50,
+      "rows_inserted": 0,
+      "rows_skipped": 4,
+      "rows_duplicated": 0,
+      "success_rate_percent": 0.0,
+      "errors_count": 4,
+      "errors": [
+        {
+          "row": 10,
+          "error": "Monto negativo: -50000.0",
+          "data": {
+            "id_transaccion": 1011,
+            "fecha": "2024-01-15",
+            "id_cliente": 2,
+            "monto": -50000.0,
+            "metodo_pago": "tarjeta_credito",
+            "estado": "completada"
+          }
+        },
+        {
+          "row": 27,
+          "error": "Monto negativo: -15000.0",
+          "data": {
+            "id_transaccion": 1028,
+            "fecha": "2024-02-01",
+            "id_cliente": 2,
+            "monto": -15000.0,
+            "metodo_pago": "transferencia",
+            "estado": "completada"
+          }
+        },
+        {
+          "row": 42,
+          "error": "Monto negativo: -25000.0",
+          "data": {
+            "id_transaccion": 1043,
+            "fecha": "2024-02-16",
+            "id_cliente": 1,
+            "monto": -25000.0,
+            "metodo_pago": "tarjeta_credito",
+            "estado": "completada"
+          }
+        },
+        {
+          "row": 0,
+          "error": "Error batch insert: 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`data_quality_monitoring`.`transacciones`, CONSTRAINT `fk_transacciones_clientes` FOREIGN KEY (`id_cliente`) REFERENCES `clientes` (`id_cliente`) ON DELETE RESTRICT ON UPDATE CASCADE)",
+          "data": null
+        }
+      ]
+    }
+  }
+}

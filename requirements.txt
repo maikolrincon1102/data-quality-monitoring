@@ -1,0 +1,19 @@
+# Data Quality Monitoring System - Dependencias Python
+# Python 3.8+
+
+# Base de Datos
+mysql-connector-python>=9.0.0
+
+# Data Processing
+pandas>=2.0.3
+
+# Testing
+pytest>=7.4.3
+pytest-cov>=4.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Build tools (para Python 3.13)
+setuptools>=68.0.0
+wheel>=0.40.0

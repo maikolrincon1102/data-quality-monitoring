@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-13T21:43:28.269969",
+    "version": "1.0.0",
+    "status": "SUCCESS",
+    "duration_seconds": 0.13
+  },
+  "stages": {
+    "load": {
+      "timestamp": "2026-02-13T21:43:28.273474",
+      "status": "PARTIAL",
+      "total_rows_read": 50,
+      "rows_inserted": 47,
+      "rows_skipped": 3,
+      "rows_duplicated": 0,
+      "success_rate_percent": 94.0,
+      "errors_count": 3,
+      "errors": [
+        {
+          "row": 10,
+          "error": "Monto negativo: -50000.0",
+          "data": {
+            "id_transaccion": 1011,
+            "fecha": "2024-01-15",
+            "id_cliente": 2,
+            "monto": -50000.0,
+            "metodo_pago": "tarjeta_credito",
+            "estado": "completada"
+          }
+        },
+        {
+          "row": 27,
+          "error": "Monto negativo: -15000.0",
+          "data": {
+            "id_transaccion": 1028,
+            "fecha": "2024-02-01",
+            "id_cliente": 2,
+            "monto": -15000.0,
+            "metodo_pago": "transferencia",
+            "estado": "completada"
+          }
+        },
+        {
+          "row": 42,
+          "error": "Monto negativo: -25000.0",
+          "data": {
+            "id_transaccion": 1043,
+            "fecha": "2024-02-16",
+            "id_cliente": 1,
+            "monto": -25000.0,
+            "metodo_pago": "tarjeta_credito",
+            "estado": "completada"
+          }
+        }
+      ]
+    },
+    "quality": {
+      "timestamp": "2026-02-13T21:43:28.325439",
+      "status": "FAIL",
+      "total_transactions": 47,
+      "total_clients": 4,
+      "total_errors": 1,
+      "error_rate_percent": 2.13,
+      "errors_by_type": {
+        "FECHA_FUTURA": 1
+      },
+      "transactions_with_errors": 1,
+      "checks_executed": [
+        "MONTO_NEGATIVO",
+        "FECHA_FUTURA",
+        "CLIENTE_INEXISTENTE",
+        "CAMPOS_NULOS"
+      ]
+    },
+    "report": {
+      "timestamp": "2026-02-13T21:43:28.367092",
+      "total_transactions": 47,
+      "total_errors": 1,
+      "quality_score": 97.87,
+      "grade": "A",
+      "errors_by_type": {
+        "FECHA_FUTURA": 1
+      },
+      "transactions_with_errors_count": 1,
+      "generated_files": [
+        "data/output/reporte_calidad.csv",
+        "data/output/reporte_calidad_details.json",
+        "data/output/reporte_calidad_stats.csv"
+      ]
+    }
+  }
+}

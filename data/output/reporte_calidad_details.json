@@ -1,0 +1,27 @@
+{
+  "reporte": {
+    "timestamp": "2026-02-13T21:43:28.367092",
+    "total_transactions": 47,
+    "total_errors": 1,
+    "quality_score": 97.87,
+    "grade": "A",
+    "errors_by_type": {
+      "FECHA_FUTURA": 1
+    },
+    "transactions_with_errors_count": 1,
+    "generated_files": [
+      "data/output/reporte_calidad.csv"
+    ]
+  },
+  "detalles_transacciones": [
+    {
+      "id_transaccion": 1024,
+      "fecha": "2030-12-31",
+      "cliente": "Mar??a G??mez",
+      "monto": 88000.0,
+      "metodo_pago": "transferencia",
+      "errores": "FECHA_FUTURA",
+      "cantidad_errores": 1
+    }
+  ]
+}

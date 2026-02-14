@@ -1,0 +1,8 @@
+﻿tipo,fecha_reporte,total_transacciones,total_errores,calidad,calificacion,detalles
+RESUMEN,2026-02-13T21:43:28.367092,47,1,97.87%,A,
+,,,,,,
+ERRORES_POR_TIPO,,,,,,
+FECHA_FUTURA,,,1,,,
+,,,,,,
+TRANSACCIONES_CON_ERRORES,,,,,,
+TRANSACCION,2030-12-31,1024,1,Mar??a G??mez,$88000.00,FECHA_FUTURA
